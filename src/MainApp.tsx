@@ -1,17 +1,10 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap/dist/js/bootstrap.bundle.min';
-import React, {useEffect, useState} from "react";
+import React, {useEffect} from "react";
 import {MainComponent, GUIComponent, Layout, GUIBottomComponent, DefaultAppComponent} from "./Component";
 import {CreateAppState, ControlPanel} from "./anigraph";
 
 import AppClasses from "./C1Scenes/MainScene"
-// import AppClasses from "./C1Scenes/Tutorial"
-// import AppClasses from "./C1Scenes/Catamari";
-// import AppClasses from "./C1Scenes/Example1"
-// import AppClasses from "./C1Scenes/Example2"
-// import AppClasses from "./C1Scenes/Example3"
-// import AppClasses from "./C1Scenes/SoundAndTextureSwitching"
-// import AppClasses from "./C1Scenes/Camera2D"
 
 
 
